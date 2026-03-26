@@ -1,0 +1,93 @@
+# Environment Variables & Credentials
+.env
+.env.local
+.env.*.local
+credentials.json
+token.json
+*.key
+*.pem
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Vector Database
+qdrant_storage/
+vector_store/
+embeddings/
+*.faiss
+
+# Downloaded Files
+downloaded_files/
+processed_docs/
+
+# Cache
+.cache/
+__pycache__/
+*.cache
+
+# IDE
+.settings/
+.project
+.pydevproject
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+
+# Data
+data/
+output/
+results/
